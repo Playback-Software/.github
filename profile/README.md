@@ -8,7 +8,7 @@
 <h1 align="center">Playback Software</h1>
 
 <p align="center">
-  A software company that builds tools designed to reduce friction.<br>
+  We build tools designed to reduce friction.<br>
   Based in Phoenix, Arizona.
 </p>
 
